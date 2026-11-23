@@ -13,8 +13,8 @@ window.APF_CONFIG = {
   // dans l'espace admin). Tant que ce champ est `null`, l'espace admin est en lecture
   // seule et affiche les instructions de configuration initiale.
   encryptedToken: {
-    salt: "k1wHHhB6dSEYV31REq9P2Q==",
-    iv: "KiWoR13kqU2Ex2rm",
-    cipher: "jMApjXMfjH15IUHeyOQKZhhYuxrTutx+qF/AT9J2Gi6WpcacPhZahBEGS3S8hrV3pU6cMvPa7gOfvk5d2rVDYF1VAWw9gjfXqA5uIdtsUaUGzMP0O+bQRHw8rIq6b3DbLKfaPPLTZ8gu5QjkdQ==",
+    salt: "ug7vVrkjyaVdSzQpGEbHfA==",
+    iv: "AERCMUeme8ijA95y",
+    cipher: "hklXaq1w8QNjTWbai8ze8JJC498u62D992zUReuqwJJ9BwO5Y/Of62kmR2yadnDRPRYV0t+a4vRSQp85a7/qTpVt11mQqehAJ1atdPLIc1/MKmk/iMSqSlmi1OWD6QRQcBQmjoQe8xF1n6UwwA==",
   },
 };
