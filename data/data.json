@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-05T13:31:47.944Z",
+  "updatedAt": "2026-11-25T09:12:45.879Z",
   "categories": [
     {
       "id": "jeux",
@@ -46,6 +46,11 @@
       "id": "autres",
       "name": "Autres ressources",
       "icon": "📎"
+    },
+    {
+      "id": "emploi",
+      "name": "Emploi",
+      "icon": "💡"
     }
   ],
   "resources": [
@@ -219,6 +224,15 @@
       "categoryId": "autres",
       "image": "https://iad.microlink.io/HvGz3W-D-VvA1eN9DhxqjgTd1ZRM0T9kCLyXbS_xNCc9IM2xB0ORs2EAGKnXVjlTRx3KMgomYYJEW6LdI92WGQ.png",
       "addedAt": "2026-09-10T13:04:11.412Z"
+    },
+    {
+      "id": "support-pas-a-pas-inscription-a-france-travail-des",
+      "title": "support \"Pas à pas\" inscription à France travail des travailleurs Esat",
+      "url": "files/mwvwndcn-le-parcours-demande-inscription-ft-esat-1.pptx",
+      "description": "Support réalisé par France Travail pour accompagner les Travailleurs d'ESAT à une inscription à France Travail.",
+      "categoryId": "emploi",
+      "image": "",
+      "addedAt": "2026-11-25T09:12:21.031Z"
     }
   ]
 }
